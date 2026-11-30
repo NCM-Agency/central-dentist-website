@@ -6,6 +6,11 @@ import SocialLinks from './SocialLinks.astro';
 
 const { business, hours, certifications } = siteSettings;
 const { description, copyright, secondaryText, quickLinks, legalLinks } = footerData;
+
+// Copyright year is automatic: any year typed in footer.json is ignored.
+// The build fills in the current year and a tiny script keeps it current between deploys.
+const copyrightYear = new Date().getFullYear();
+const copyrightText = copyright.replace(/^\s*©?\s*(\d{4}\s*)?/, '');
 ---
 
 <footer class="text-white section-padding" style="background-color: #2d3748;" data-gjs-type="footer">
@@ -127,7 +132,8 @@ const { description, copyright, secondaryText, quickLinks, legalLinks } = footer
     <div class="border-t border-gray-medium/30 pt-6">
       <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
         <div class="font-body text-sm text-gray-medium">
-          {copyright}
+          © <span class="cd-year">{copyrightYear}</span> {copyrightText}
+          <script is:inline>document.querySelectorAll('.cd-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
         </div>
 
         <div class="flex space-x-6 font-body text-sm text-gray-medium">

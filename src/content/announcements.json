@@ -4,7 +4,7 @@
     {
       "id": "holidays-2026",
       "label": "Holiday Closures",
-      "message": "Our office will be closed Thursday, December 24 and Friday, December 25, and from Thursday, December 31 through Monday, January 4. We are open regular hours December 28 to 30, and regular hours resume Tuesday, January 5 (Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 2 PM).",
+      "message": "Closed Dec 24 and 25, and Dec 31 through Jan 4.",
       "showFrom": "2026-12-01T00:00:00-06:00",
       "showUntil": "2027-01-05T00:00:00-06:00"
     }
